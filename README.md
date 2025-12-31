@@ -1,2 +1,2 @@
 # String Inspector
-
+I used the includes() method to check if a string contains a specific substring. If the substring is found within the string, the method returns true otherwise, it returns false. I then used the splice() method to extract a portion of a string and return a new string, without modifying the original string. It takes two parameters: the  starting index and the optional ending index. 
